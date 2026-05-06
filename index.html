@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mon Projet</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background: #f0f4ff;
+      }
+
+      header {
+        background: #1e3a8a;
+        color: white;
+        text-align: center;
+        padding: 40px;
+      }
+
+      header h1 {
+        font-size: 2rem;
+      }
+
+      header p {
+        margin-top: 10px;
+        opacity: 0.8;
+      }
+
+      .container {
+        text-align: center;
+        padding: 50px;
+      }
+
+      .container p {
+        color: #555;
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+      }
+
+      .cards {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-bottom: 40px;
+      }
+
+      .card {
+        background: white;
+        border-radius: 12px;
+        padding: 25px 35px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        min-width: 150px;
+      }
+
+      .card h3 {
+        color: #1e3a8a;
+        font-size: 1.8rem;
+      }
+
+      .card p {
+        color: #666;
+        font-size: 0.9rem;
+        margin-top: 5px;
+      }
+
+      button {
+        padding: 12px 30px;
+        background: #1e3a8a;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 1rem;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: #2d4fb5;
+      }
+
+      footer {
+        text-align: center;
+        padding: 20px;
+        color: #888;
+        font-size: 0.9rem;
+        margin-top: 30px;
+        border-top: 1px solid #ddd;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>🌍 Mon Premier Projet</h1>
+      <p>Réalisé avec Python, HTML et Git</p>
+    </header>
+
+    <div class="container">
+      <p>Bienvenue sur mon site web !</p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>🐍</h3>
+          <p>Python</p>
+        </div>
+        <div class="card">
+          <h3>🌐</h3>
+          <p>HTML/CSS</p>
+        </div>
+        <div class="card">
+          <h3>📦</h3>
+          <p>Git/GitHub</p>
+        </div>
+      </div>
+
+      <button onclick="alert('Projet fonctionnel ✅')">Tester le projet</button>
+    </div>
+
+    <footer>Réalisé par Ton Nom — 2025-2026</footer>
+  </body>
+</html>
