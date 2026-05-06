@@ -52,8 +52,8 @@ Ouvrir index.html dans le navigateur.
 
 ## 👥 Auteurs
 
-- Ton Nom
-- Ton Prénom
+- Rayhane 
+- BERZIG 
 
 ## 🏫 Informations
 
